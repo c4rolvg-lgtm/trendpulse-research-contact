@@ -1,5 +1,10 @@
 # TrendPulse Research Contact
 
+Popul4r Research (formerly TrendPulse Research)
+is an independent research initiative investigating
+whether publicly available attention signals can
+help identify emerging topics.
+
 This repository provides a public contact channel for
 the TrendPulse research data collection client.
 
